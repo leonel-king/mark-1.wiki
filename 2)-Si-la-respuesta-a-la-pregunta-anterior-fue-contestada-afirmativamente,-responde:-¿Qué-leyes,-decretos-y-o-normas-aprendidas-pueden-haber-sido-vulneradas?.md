@@ -1,0 +1,1 @@
+se vio en falta la ley 25.326 (Ley de Protección de los Datos Personales) y fueron violadas las normativas de articulo º4, articulo º5, articulo º7,articulo º9, articulo º10, articulo º11, articulo º24 etcétera.
